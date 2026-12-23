@@ -102,7 +102,7 @@ Once it is merged, machines with auto-update on refresh the marketplace in the b
 3. Write `agents/<agent>.md`: limit its tools, preload the standards and language skills, define its report format and severities.
 4. Add a `skills/review/SKILL.md` command if it will be invoked by hand.
 5. Keep the plugin self-contained: nothing outside `plugins/<role>/` is installed with it.
-6. Release it as under [Developing and releasing](#developing-and-releasing): a ticket, a branch, a `version` bump on every change, `claude plugin validate`, and a pull request.
+6. Release it as under [Developing and releasing](#developing-and-releasin): a ticket, a branch, a `version` bump on every change, `claude plugin validate`, and a pull request.
 7. Pilot it on one repository before relying on it.
 
 ## References

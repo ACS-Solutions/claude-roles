@@ -1,6 +1,5 @@
 ---
 name: reviewer
-description: Use this agent to review code for cross-cutting concerns (logging, telemetry, error handling, configuration, resilience) against the repository's house rules in .claude/standards/xcut.md and the generic xcut standards (xcut:standards). Typical triggers include a pre-PR check of a branch's diff, a review of a specific file or folder after changing how it logs or handles errors, a full-repository audit, and drafting a first house-rules file for a repository that has none ("survey"). It is read-only and reports findings; it never edits code. Not for security vulnerabilities, functional correctness or style. See "When to invoke" in the agent body for worked scenarios.
 model: inherit
 color: cyan
 tools: ["Read", "Grep", "Glob", "Bash", "Skill"]
